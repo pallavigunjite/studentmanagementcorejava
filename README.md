@@ -1,0 +1,2 @@
+# studentmanagementcorejava
+"core java  project"
